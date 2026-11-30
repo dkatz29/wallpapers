@@ -1,16 +1,11 @@
 {
   "date": "2026-11-30",
-  "title": "Still Pond",
-  "seed": 31764,
-  "style": "ripples",
-  "families": ["teal", "grey"],
-  "params": {
-    "sets": 2,
-    "r_max": 0.9,
-    "opacity": 0.88,
-    "gradient_angle": 100
-  },
-  "light": { "background": ["fog", "cloud"], "layers": ["cloud", "seafoam", "fog", "lagoon", "stone"] },
-  "dark":  { "background": ["ink", "graphite"], "layers": ["graphite", "harbor", "ink", "deep_teal", "slate"] },
-  "notes": "Two sets of quiet concentric rings spreading across a grey pond, seafoam and stone alternating like rain settling at first light."
+  "title": "Khaki Dawn",
+  "seed": 73519,
+  "style": "sunburst",
+  "families": ["blue", "khaki"],
+  "params": { "cx": 0.27, "cy": 0.8, "rays": 14, "r": 0.17, "gradient_angle": 120 },
+  "light": { "background": ["linen", "ice"], "layers": ["sky", "khaki", "ice", "khaki", "cornflower"] },
+  "dark":  { "background": ["midnight", "ink"], "layers": ["navy", "olive_khaki", "ink", "olive_khaki", "ocean"] },
+  "notes": "A mid-century sunrise of khaki and soft blue rays fanning from the lower left."
 }
