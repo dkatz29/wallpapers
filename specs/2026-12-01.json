@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "title": "Rain Circles",
+  "seed": 27754,
+  "style": "ripples",
+  "families": ["teal", "grey"],
+  "params": { "sets": 3, "r_max": 0.6, "gradient_angle": 100, "opacity": 0.9 },
+  "light": { "background": ["fog", "cloud"], "layers": ["cloud", "seafoam", "stone", "lagoon", "seafoam"] },
+  "dark":  { "background": ["ink", "graphite"], "layers": ["graphite", "harbor", "ink", "deep_teal", "harbor"] },
+  "notes": "Two sets of rain rings spreading across a grey pond, teal glinting where they meet."
+}
