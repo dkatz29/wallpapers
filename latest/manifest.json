@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-01",
-  "title": "Rain Circles",
-  "style": "ripples",
-  "spec": "specs/2026-12-01.json",
+  "date": "2026-12-02",
+  "title": "Paper Desert",
+  "style": "folds",
+  "spec": "specs/2026-12-02.json",
   "size": [
     1878,
     2670
   ],
-  "rendered_at": "2026-12-01T06:00:44+00:00"
+  "rendered_at": "2026-12-02T06:16:54+00:00"
 }

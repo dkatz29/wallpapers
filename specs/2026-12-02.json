@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "title": "Paper Desert",
+  "seed": 61439,
+  "style": "folds",
+  "families": ["tan", "khaki", "grey"],
+  "params": { "tilt": -0.14, "top": 0.3, "bottom": 0.9, "gradient_angle": 80, "echo": false },
+  "light": { "background": ["linen", "parchment"], "layers": ["sand", "khaki", "cloud", "dune", "fog"] },
+  "dark":  { "background": ["ink", "graphite"], "layers": ["umber", "olive_khaki", "graphite", "slate", "ink"] },
+  "notes": "Folded sheets of sand and khaki paper creasing across a quiet linen sky."
+}
