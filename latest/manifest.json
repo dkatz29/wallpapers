@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-02",
-  "title": "Paper Desert",
-  "style": "folds",
-  "spec": "specs/2026-12-02.json",
+  "date": "2026-12-03",
+  "title": "Tidal Turn",
+  "style": "twist",
+  "spec": "specs/2026-12-03.json",
   "size": [
     1878,
     2670
   ],
-  "rendered_at": "2026-12-02T06:16:54+00:00"
+  "rendered_at": "2026-12-03T06:11:22+00:00"
 }

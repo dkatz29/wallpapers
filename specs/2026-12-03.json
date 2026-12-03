@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03",
+  "title": "Tidal Turn",
+  "seed": 73519,
+  "style": "twist",
+  "families": ["blue", "teal"],
+  "params": {
+    "exponent": 4,
+    "twist": 7,
+    "cx": 0.62,
+    "cy": 0.52,
+    "r_max": 0.44,
+    "r_min": 0.09,
+    "gradient_angle": 120
+  },
+  "light": { "background": ["ice", "mist"], "layers": ["mist", "seafoam", "sky", "lagoon", "cornflower", "teal"] },
+  "dark":  { "background": ["midnight", "navy"], "layers": ["navy", "harbor", "ocean", "deep_teal", "harbor", "teal"] },
+  "notes": "Nested rounded squares turning like a slow tide, blue and teal deepening toward the centre."
+}
