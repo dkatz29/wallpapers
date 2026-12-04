@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "title": "Postcard Stack",
+  "seed": 58203,
+  "style": "cards",
+  "families": ["blue", "teal", "tan", "khaki", "grey"],
+  "params": {
+    "rotation": -10,
+    "spread": 6,
+    "w": 0.6,
+    "h": 0.42,
+    "gradient_angle": 160
+  },
+  "light": { "background": ["linen", "fog"], "layers": ["cloud", "parchment", "khaki", "seafoam", "sky", "ocean"] },
+  "dark":  { "background": ["ink", "graphite"], "layers": ["graphite", "umber", "olive_khaki", "harbor", "navy", "deep_teal"] },
+  "notes": "A loose fan of flat cards, each a different family, like postcards collected over a season."
+}
