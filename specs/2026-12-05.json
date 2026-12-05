@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "title": "Stone Pills",
+  "seed": 31877,
+  "style": "capsules",
+  "families": ["tan", "grey"],
+  "params": {
+    "angle": 24,
+    "thickness": 0.24,
+    "spacing": 0.7,
+    "gradient_angle": 120
+  },
+  "light": { "background": ["linen", "fog"], "layers": ["parchment", "cloud", "sand", "stone", "dune"] },
+  "dark":  { "background": ["ink", "graphite"], "layers": ["graphite", "umber", "slate", "graphite", "umber"] },
+  "notes": "A quiet tonal day: sandstone and pebble-grey pills sliding diagonally across warm paper."
+}

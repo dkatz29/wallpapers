@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
-  "title": "Postcard Stack",
-  "style": "cards",
-  "spec": "specs/2026-12-04.json",
+  "date": "2026-12-05",
+  "title": "Stone Pills",
+  "style": "capsules",
+  "spec": "specs/2026-12-05.json",
   "size": [
     1878,
     2670
   ],
-  "rendered_at": "2026-12-04T06:28:26+00:00"
+  "rendered_at": "2026-12-05T07:52:06+00:00"
 }
