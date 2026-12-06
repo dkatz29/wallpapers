@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "title": "Kelp Shore",
+  "seed": 60417,
+  "style": "waves",
+  "families": ["blue", "teal", "khaki"],
+  "params": {
+    "amplitude": 0.045,
+    "top": 0.34,
+    "bottom": 0.88,
+    "echo": false,
+    "gradient_angle": 90
+  },
+  "light": { "background": ["ice", "linen"], "layers": ["mist", "khaki", "seafoam", "sky", "lagoon", "cornflower"] },
+  "dark":  { "background": ["midnight", "navy"], "layers": ["navy", "olive_khaki", "harbor", "ocean", "deep_teal", "harbor"] },
+  "notes": "Flowing bands of sea and kelp-khaki rolling in under a pale winter sky."
+}

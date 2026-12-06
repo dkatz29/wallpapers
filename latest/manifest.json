@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-05",
-  "title": "Stone Pills",
-  "style": "capsules",
-  "spec": "specs/2026-12-05.json",
+  "date": "2026-12-06",
+  "title": "Kelp Shore",
+  "style": "waves",
+  "spec": "specs/2026-12-06.json",
   "size": [
     1878,
     2670
   ],
-  "rendered_at": "2026-12-05T07:52:06+00:00"
+  "rendered_at": "2026-12-06T06:49:07+00:00"
 }
