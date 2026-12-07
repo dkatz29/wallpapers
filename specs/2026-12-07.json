@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "title": "Terrace Pools",
+  "seed": 72931,
+  "style": "steps",
+  "families": ["tan", "teal"],
+  "params": {
+    "direction": "right",
+    "radius": 0.08,
+    "gradient_angle": 100
+  },
+  "light": { "background": ["linen", "parchment"], "layers": ["sand", "seafoam", "dune", "lagoon", "teal"] },
+  "dark":  { "background": ["ink", "graphite"], "layers": ["umber", "harbor", "umber", "deep_teal", "teal"] },
+  "notes": "Sandstone ledges stepping down into pools of teal water, like warm travertine terraces."
+}
