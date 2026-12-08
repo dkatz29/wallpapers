@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-08",
+  "title": "Harbor Lights",
+  "seed": 60817,
+  "style": "dots",
+  "families": ["blue", "khaki"],
+  "params": { "cols": 8, "offset": true, "gradient_angle": 100 },
+  "light": { "background": ["linen", "ice"], "layers": ["ice", "khaki", "mist", "sky", "cornflower"] },
+  "dark":  { "background": ["ink", "midnight"], "layers": ["midnight", "olive_khaki", "navy", "navy", "ocean"] },
+  "notes": "A staggered grid of dots swelling from pale khaki mist to deep ocean blue, like harbour lights coming on across the water."
+}

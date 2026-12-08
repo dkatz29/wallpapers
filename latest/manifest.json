@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-07",
-  "title": "Terrace Pools",
-  "style": "steps",
-  "spec": "specs/2026-12-07.json",
+  "date": "2026-12-08",
+  "title": "Harbor Lights",
+  "style": "dots",
+  "spec": "specs/2026-12-08.json",
   "size": [
     1878,
     2670
   ],
-  "rendered_at": "2026-12-07T06:28:14+00:00"
+  "rendered_at": "2026-12-08T07:17:29+00:00"
 }
